@@ -1,0 +1,9 @@
+scenario,trade,day,price,notional,collateral,gas_cost,slippage_cost
+Base Case,Open Short Hedge,0,2000.0,10000.0,10000.0,9.0,10.0
+Base Case,Close Short Hedge,180,2000.0,10000.0,10000.0,6.0,10.0
+Optimistic Case,Open Short Hedge,0,2000.0,10000.0,10000.0,9.0,10.0
+Optimistic Case,Close Short Hedge,180,2600.0,10000.0,10000.0,6.0,10.0
+Stress Case,Open Short Hedge,0,2000.0,10000.0,10000.0,9.0,10.0
+Stress Case,Close Short Hedge,180,1200.0,10000.0,10000.0,6.0,10.0
+GBM Random Walk,Open Short Hedge,0,2000.0,10000.0,10000.0,9.0,10.0
+GBM Random Walk,Close Short Hedge,180,2000.0,10000.0,10000.0,6.0,10.0

@@ -1,0 +1,14 @@
+parameter,value
+ETH Entry Price,2000.0
+Collateral (USDC),10000.0
+Hedge Notional,10000.0
+Leverage,1.0
+Daily Funding Rate (bps),3.0
+Lending APY (%),5.0
+Performance Fee (%),10.0
+Management Fee (%),0.5
+Gas Cost (USD),15.0
+Slippage (%),0.1
+Maintenance Margin (%),5.0
+Initial Margin (%),10.0
+Holding Period (days),180.0
